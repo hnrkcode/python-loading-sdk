@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.5.5 (2026-11-30)
+
+- Updated dependencies.
+
 ## 0.5.4 (2026-11-24)
 
 - Added dependabot configuration for automatic dependency updates.
